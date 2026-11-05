@@ -1,0 +1,15 @@
+
+path: /home/transport_data/anno/  # dataset root dir
+train: images  # train images (relative to 'path')
+val: images  # val images (relative to 'path')
+
+# Classes
+names:
+  0: bicycle
+  1: car
+  2: motorcycle
+  3: airplane
+  4: bus
+  5: train
+  6: truck
+  7: boat
